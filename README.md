@@ -12,7 +12,7 @@ Cabinet d’ingénierie immobilière, patrimoniale et stratégique. Le cabinet i
 
 | Session | Projet | Promotion |
 |---|---|---|
-| 11 au 29 janvier 2027 | **Observatoire SITAEL du Loiret** — une carte des ventes et des étiquettes énergie, commune par commune | Bachelor 3 |
+| 8 au 26 mars 2027 | **Observatoire SITAEL du Loiret** — une carte des ventes et des étiquettes énergie, commune par commune | Bachelor 1 et 2 |
 | 8 au 26 mars 2027 | **Mon budget d’achat** — le vrai coût d’un achat immobilier, calculé avant de signer | Bachelor 1 et 2 |
 
 Les dépôts des équipes sont privés : chaque équipe ne voit que le sien.
